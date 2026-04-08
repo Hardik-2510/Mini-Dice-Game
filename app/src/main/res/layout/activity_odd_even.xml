@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:textColor="@color/black"
+    android:background="@drawable/back_dice"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/turnText"
+        android:layout_width="139dp"
+        android:layout_height="22dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="138dp"
+        android:layout_marginTop="160dp"
+        android:layout_marginBottom="16dp"
+        android:text="Player 1's Turn"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/centerArea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:textColor="@color/black"
+            android:id="@+id/player1ChoiceText"
+            android:text="Player 1: "
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <ImageView
+            android:id="@+id/diceImage"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_margin="10dp"
+            android:src="@drawable/dice1" />
+
+        <Button
+            android:backgroundTint="@color/white"
+            android:textColor="@color/black"
+            android:id="@+id/rollButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="ROLL" />
+
+        <TextView
+            android:textColor="@color/black"
+            android:id="@+id/player2ChoiceText"
+            android:text="Player 2: "
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:textColor="@color/black"
+            android:id="@+id/player3ChoiceText"
+            android:text="Player 3: "
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone" />
+
+        <TextView
+            android:textColor="@color/black"
+            android:id="@+id/player4ChoiceText"
+            android:text="Player 4: "
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <!-- PLAYER 1 (TOP) -->
+    <LinearLayout
+        android:textColor="@color/black"
+        android:id="@+id/playerTop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/centerArea"
+        android:layout_centerHorizontal="true"
+        android:orientation="vertical"
+        android:padding="10dp" />
+
+    <!-- PLAYER 2 (BOTTOM) -->
+    <LinearLayout
+        android:textColor="@color/black"
+        android:id="@+id/playerBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/centerArea"
+        android:layout_centerHorizontal="true"
+        android:orientation="vertical"
+        android:padding="10dp" />
+
+    <!-- PLAYER 3 (LEFT) -->
+    <LinearLayout
+        android:textColor="@color/black"
+        android:id="@+id/playerLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toStartOf="@id/centerArea"
+        android:layout_centerVertical="true"
+        android:orientation="vertical"
+        android:padding="10dp" />
+
+    <!-- PLAYER 4 (RIGHT) -->
+    <LinearLayout
+        android:textColor="@color/black"
+        android:id="@+id/playerRight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/centerArea"
+        android:layout_centerVertical="true"
+        android:orientation="vertical"
+        android:padding="10dp" />
+
+</RelativeLayout>

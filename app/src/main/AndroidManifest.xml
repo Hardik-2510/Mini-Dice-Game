@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher_logo_round"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_logo_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MiniDiceGame">
+
+        <!-- SPLASH SCREEN (NEW LAUNCHER) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- MAIN MENU (NO LONGER LAUNCHER) -->
+        <activity
+            android:name=".MainMenuActivity"
+            android:exported="false" />
+
+        <!-- GAME SELECTION MENU -->
+        <activity
+            android:name=".GameSelectionActivity"
+            android:exported="false" />
+
+        <!-- GAME SCREEN -->
+        <activity
+            android:name=".GameActivity"
+            android:exported="false" />
+
+        <!-- HELP SCREEN -->
+        <activity
+            android:name=".HelpActivity"
+            android:exported="false" />
+
+        <!-- NEW ODD/EVEN GAME -->
+        <activity
+            android:name=".OddEvenActivity"
+            android:exported="false" />
+
+    </application>
+
+
+</manifest>
